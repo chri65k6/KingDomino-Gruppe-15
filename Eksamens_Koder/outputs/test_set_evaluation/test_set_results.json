@@ -1,0 +1,3571 @@
+[
+  {
+    "image_path": "C:\\Users\\mmads\\Documents\\UNI\\2_Semester\\Design_og_udvikling_af_AIsystemer\\MiniprojektDUAS\\Eksamens Koder\\data\\King Domino dataset\\46.jpg",
+    "terrain_grid": [
+      [
+        "field",
+        "water",
+        "water",
+        "forest",
+        "forest"
+      ],
+      [
+        "field",
+        "field",
+        "forest",
+        "forest",
+        "forest"
+      ],
+      [
+        "field",
+        "water",
+        "forest",
+        "forest",
+        "swamp"
+      ],
+      [
+        "field",
+        "water",
+        "water",
+        "forest",
+        "mine"
+      ],
+      [
+        "field",
+        "field",
+        "field",
+        "forest",
+        "castle"
+      ]
+    ],
+    "crown_grid": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "components": [
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "size": 8,
+        "crowns": 1,
+        "points": 8
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "size": 2,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "size": 9,
+        "crowns": 3,
+        "points": 27
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "size": 3,
+        "crowns": 2,
+        "points": 6
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            2,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "mine",
+        "cells": [
+          [
+            3,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 2,
+        "points": 2
+      },
+      {
+        "terrain": "castle",
+        "cells": [
+          [
+            4,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      }
+    ],
+    "terrain_points": 43,
+    "bonus_points": 5,
+    "bonuses": [
+      {
+        "name": "Harmony",
+        "points": 5,
+        "description": "all board positions are filled"
+      }
+    ],
+    "total_points": 48,
+    "terrain_corrections": []
+  },
+  {
+    "image_path": "C:\\Users\\mmads\\Documents\\UNI\\2_Semester\\Design_og_udvikling_af_AIsystemer\\MiniprojektDUAS\\Eksamens Koder\\data\\King Domino dataset\\47.jpg",
+    "terrain_grid": [
+      [
+        "forest",
+        "forest",
+        "forest",
+        "field",
+        "field"
+      ],
+      [
+        "grass",
+        "grass",
+        "grass",
+        "field",
+        "mine"
+      ],
+      [
+        "water",
+        "grass",
+        "castle",
+        "field",
+        "mine"
+      ],
+      [
+        "swamp",
+        "grass",
+        "grass",
+        "field",
+        "grass"
+      ],
+      [
+        "water",
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ]
+    ],
+    "crown_grid": [
+      [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    ],
+    "components": [
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "size": 3,
+        "crowns": 1,
+        "points": 3
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "size": 5,
+        "crowns": 3,
+        "points": 15
+      },
+      {
+        "terrain": "grass",
+        "cells": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "size": 11,
+        "crowns": 4,
+        "points": 44
+      },
+      {
+        "terrain": "mine",
+        "cells": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "size": 2,
+        "crowns": 1,
+        "points": 2
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            2,
+            0
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "castle",
+        "cells": [
+          [
+            2,
+            2
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            3,
+            0
+          ]
+        ],
+        "size": 1,
+        "crowns": 2,
+        "points": 2
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            4,
+            0
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      }
+    ],
+    "terrain_points": 66,
+    "bonus_points": 15,
+    "bonuses": [
+      {
+        "name": "Middle Kingdom",
+        "points": 10,
+        "description": "castle/home is placed in the center tile",
+        "cell": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "Harmony",
+        "points": 5,
+        "description": "all board positions are filled"
+      }
+    ],
+    "total_points": 81,
+    "terrain_corrections": []
+  },
+  {
+    "image_path": "C:\\Users\\mmads\\Documents\\UNI\\2_Semester\\Design_og_udvikling_af_AIsystemer\\MiniprojektDUAS\\Eksamens Koder\\data\\King Domino dataset\\50.jpg",
+    "terrain_grid": [
+      [
+        "forest",
+        "forest",
+        "forest",
+        "field",
+        "grass"
+      ],
+      [
+        "forest",
+        "forest",
+        "forest",
+        "field",
+        "grass"
+      ],
+      [
+        "forest",
+        "water",
+        "home",
+        "field",
+        "grass"
+      ],
+      [
+        "water",
+        "water",
+        "field",
+        "field",
+        "mine"
+      ],
+      [
+        "water",
+        "water",
+        "water",
+        "swamp",
+        "mine"
+      ]
+    ],
+    "crown_grid": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "components": [
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "size": 7,
+        "crowns": 2,
+        "points": 14
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "size": 5,
+        "crowns": 2,
+        "points": 10
+      },
+      {
+        "terrain": "grass",
+        "cells": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "size": 3,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "size": 6,
+        "crowns": 1,
+        "points": 6
+      },
+      {
+        "terrain": "home",
+        "cells": [
+          [
+            2,
+            2
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "mine",
+        "cells": [
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "size": 2,
+        "crowns": 2,
+        "points": 4
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            4,
+            3
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      }
+    ],
+    "terrain_points": 34,
+    "bonus_points": 15,
+    "bonuses": [
+      {
+        "name": "Middle Kingdom",
+        "points": 10,
+        "description": "castle/home is placed in the center tile",
+        "cell": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "Harmony",
+        "points": 5,
+        "description": "all board positions are filled"
+      }
+    ],
+    "total_points": 49,
+    "terrain_corrections": []
+  },
+  {
+    "image_path": "C:\\Users\\mmads\\Documents\\UNI\\2_Semester\\Design_og_udvikling_af_AIsystemer\\MiniprojektDUAS\\Eksamens Koder\\data\\King Domino dataset\\51.jpg",
+    "terrain_grid": [
+      [
+        "grass",
+        "grass",
+        "water",
+        "water",
+        "field"
+      ],
+      [
+        "water",
+        "forest",
+        "forest",
+        "mine",
+        "field"
+      ],
+      [
+        "forest",
+        "forest",
+        "home",
+        "grass",
+        "field"
+      ],
+      [
+        "field",
+        "swamp",
+        "water",
+        "grass",
+        "field"
+      ],
+      [
+        "grass",
+        "grass",
+        "grass",
+        "grass",
+        "field"
+      ]
+    ],
+    "crown_grid": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        0
+      ]
+    ],
+    "components": [
+      {
+        "terrain": "grass",
+        "cells": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "size": 2,
+        "crowns": 1,
+        "points": 2
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "size": 2,
+        "crowns": 2,
+        "points": 4
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "size": 5,
+        "crowns": 1,
+        "points": 5
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            1,
+            0
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "size": 4,
+        "crowns": 1,
+        "points": 4
+      },
+      {
+        "terrain": "mine",
+        "cells": [
+          [
+            1,
+            3
+          ]
+        ],
+        "size": 1,
+        "crowns": 2,
+        "points": 2
+      },
+      {
+        "terrain": "home",
+        "cells": [
+          [
+            2,
+            2
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "grass",
+        "cells": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "size": 6,
+        "crowns": 3,
+        "points": 18
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            3,
+            0
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            3,
+            1
+          ]
+        ],
+        "size": 1,
+        "crowns": 2,
+        "points": 2
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            3,
+            2
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      }
+    ],
+    "terrain_points": 37,
+    "bonus_points": 15,
+    "bonuses": [
+      {
+        "name": "Middle Kingdom",
+        "points": 10,
+        "description": "castle/home is placed in the center tile",
+        "cell": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "Harmony",
+        "points": 5,
+        "description": "all board positions are filled"
+      }
+    ],
+    "total_points": 52,
+    "terrain_corrections": []
+  },
+  {
+    "image_path": "C:\\Users\\mmads\\Documents\\UNI\\2_Semester\\Design_og_udvikling_af_AIsystemer\\MiniprojektDUAS\\Eksamens Koder\\data\\King Domino dataset\\53.jpg",
+    "terrain_grid": [
+      [
+        "field",
+        "water",
+        "water",
+        "forest",
+        "forest"
+      ],
+      [
+        "field",
+        "forest",
+        "forest",
+        "field",
+        "water"
+      ],
+      [
+        "swamp",
+        "grass",
+        "castle",
+        "water",
+        "water"
+      ],
+      [
+        "grass",
+        "grass",
+        "forest",
+        "water",
+        "water"
+      ],
+      [
+        "field",
+        "field",
+        "forest",
+        "forest",
+        "forest"
+      ]
+    ],
+    "crown_grid": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "components": [
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "size": 2,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "size": 2,
+        "crowns": 1,
+        "points": 2
+      },
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "size": 2,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "size": 2,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            1,
+            3
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "size": 5,
+        "crowns": 2,
+        "points": 10
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            2,
+            0
+          ]
+        ],
+        "size": 1,
+        "crowns": 1,
+        "points": 1
+      },
+      {
+        "terrain": "grass",
+        "cells": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "size": 3,
+        "crowns": 2,
+        "points": 6
+      },
+      {
+        "terrain": "castle",
+        "cells": [
+          [
+            2,
+            2
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "size": 4,
+        "crowns": 1,
+        "points": 4
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "size": 2,
+        "crowns": 0,
+        "points": 0
+      }
+    ],
+    "terrain_points": 23,
+    "bonus_points": 15,
+    "bonuses": [
+      {
+        "name": "Middle Kingdom",
+        "points": 10,
+        "description": "castle/home is placed in the center tile",
+        "cell": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "Harmony",
+        "points": 5,
+        "description": "all board positions are filled"
+      }
+    ],
+    "total_points": 38,
+    "terrain_corrections": []
+  },
+  {
+    "image_path": "C:\\Users\\mmads\\Documents\\UNI\\2_Semester\\Design_og_udvikling_af_AIsystemer\\MiniprojektDUAS\\Eksamens Koder\\data\\King Domino dataset\\54.jpg",
+    "terrain_grid": [
+      [
+        "forest",
+        "forest",
+        "forest",
+        "field",
+        "grass"
+      ],
+      [
+        "forest",
+        "forest",
+        "forest",
+        "field",
+        "grass"
+      ],
+      [
+        "forest",
+        "water",
+        "castle",
+        "field",
+        "grass"
+      ],
+      [
+        "water",
+        "water",
+        "field",
+        "field",
+        "mine"
+      ],
+      [
+        "water",
+        "water",
+        "water",
+        "swamp",
+        "mine"
+      ]
+    ],
+    "crown_grid": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "components": [
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "size": 7,
+        "crowns": 2,
+        "points": 14
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "size": 5,
+        "crowns": 2,
+        "points": 10
+      },
+      {
+        "terrain": "grass",
+        "cells": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "size": 3,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "size": 6,
+        "crowns": 1,
+        "points": 6
+      },
+      {
+        "terrain": "castle",
+        "cells": [
+          [
+            2,
+            2
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "mine",
+        "cells": [
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "size": 2,
+        "crowns": 2,
+        "points": 4
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            4,
+            3
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      }
+    ],
+    "terrain_points": 34,
+    "bonus_points": 15,
+    "bonuses": [
+      {
+        "name": "Middle Kingdom",
+        "points": 10,
+        "description": "castle/home is placed in the center tile",
+        "cell": [
+          2,
+          2
+        ]
+      },
+      {
+        "name": "Harmony",
+        "points": 5,
+        "description": "all board positions are filled"
+      }
+    ],
+    "total_points": 49,
+    "terrain_corrections": []
+  },
+  {
+    "image_path": "C:\\Users\\mmads\\Documents\\UNI\\2_Semester\\Design_og_udvikling_af_AIsystemer\\MiniprojektDUAS\\Eksamens Koder\\data\\King Domino dataset\\56.jpg",
+    "terrain_grid": [
+      [
+        "mine",
+        "forest",
+        "water",
+        "water",
+        "water"
+      ],
+      [
+        "field",
+        "forest",
+        "water",
+        "water",
+        "water"
+      ],
+      [
+        "field",
+        "field",
+        "mine",
+        "water",
+        "water"
+      ],
+      [
+        "swamp",
+        "swamp",
+        "swamp",
+        "forest",
+        "forest"
+      ],
+      [
+        "swamp",
+        "swamp",
+        "home",
+        "field",
+        "forest"
+      ]
+    ],
+    "crown_grid": [
+      [
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "components": [
+      {
+        "terrain": "mine",
+        "cells": [
+          [
+            0,
+            0
+          ]
+        ],
+        "size": 1,
+        "crowns": 2,
+        "points": 2
+      },
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "size": 2,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "size": 8,
+        "crowns": 3,
+        "points": 24
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "size": 3,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "mine",
+        "cells": [
+          [
+            2,
+            2
+          ]
+        ],
+        "size": 1,
+        "crowns": 2,
+        "points": 2
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "size": 5,
+        "crowns": 2,
+        "points": 10
+      },
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "size": 3,
+        "crowns": 2,
+        "points": 6
+      },
+      {
+        "terrain": "home",
+        "cells": [
+          [
+            4,
+            2
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            4,
+            3
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      }
+    ],
+    "terrain_points": 44,
+    "bonus_points": 5,
+    "bonuses": [
+      {
+        "name": "Harmony",
+        "points": 5,
+        "description": "all board positions are filled"
+      }
+    ],
+    "total_points": 49,
+    "terrain_corrections": []
+  },
+  {
+    "image_path": "C:\\Users\\mmads\\Documents\\UNI\\2_Semester\\Design_og_udvikling_af_AIsystemer\\MiniprojektDUAS\\Eksamens Koder\\data\\King Domino dataset\\61.jpg",
+    "terrain_grid": [
+      [
+        "grass",
+        "forest",
+        "grass",
+        "grass",
+        "water"
+      ],
+      [
+        "grass",
+        "forest",
+        "grass",
+        "field",
+        "forest"
+      ],
+      [
+        "grass",
+        "grass",
+        "grass",
+        "field",
+        "castle"
+      ],
+      [
+        "grass",
+        "swamp",
+        "grass",
+        "field",
+        "field"
+      ],
+      [
+        "grass",
+        "swamp",
+        "grass",
+        "water",
+        "water"
+      ]
+    ],
+    "crown_grid": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        2,
+        0,
+        0
+      ]
+    ],
+    "components": [
+      {
+        "terrain": "grass",
+        "cells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "size": 12,
+        "crowns": 4,
+        "points": 48
+      },
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "size": 2,
+        "crowns": 1,
+        "points": 2
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            0,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "size": 4,
+        "crowns": 2,
+        "points": 8
+      },
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            1,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "castle",
+        "cells": [
+          [
+            2,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "size": 2,
+        "crowns": 3,
+        "points": 6
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "size": 2,
+        "crowns": 0,
+        "points": 0
+      }
+    ],
+    "terrain_points": 64,
+    "bonus_points": 5,
+    "bonuses": [
+      {
+        "name": "Harmony",
+        "points": 5,
+        "description": "all board positions are filled"
+      }
+    ],
+    "total_points": 69,
+    "terrain_corrections": []
+  },
+  {
+    "image_path": "C:\\Users\\mmads\\Documents\\UNI\\2_Semester\\Design_og_udvikling_af_AIsystemer\\MiniprojektDUAS\\Eksamens Koder\\data\\King Domino dataset\\62.jpg",
+    "terrain_grid": [
+      [
+        "field",
+        "swamp",
+        "swamp",
+        "field",
+        "forest"
+      ],
+      [
+        "mine",
+        "mine",
+        "field",
+        "field",
+        "forest"
+      ],
+      [
+        "mine",
+        "field",
+        "field",
+        "forest",
+        "forest"
+      ],
+      [
+        "water",
+        "field",
+        "field",
+        "field",
+        "forest"
+      ],
+      [
+        "grass",
+        "grass",
+        "field",
+        "forest",
+        "forest"
+      ]
+    ],
+    "crown_grid": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "components": [
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            0,
+            0
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "size": 2,
+        "crowns": 1,
+        "points": 2
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "size": 9,
+        "crowns": 1,
+        "points": 9
+      },
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "size": 7,
+        "crowns": 2,
+        "points": 14
+      },
+      {
+        "terrain": "mine",
+        "cells": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "size": 3,
+        "crowns": 3,
+        "points": 9
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            3,
+            0
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "grass",
+        "cells": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "size": 2,
+        "crowns": 2,
+        "points": 4
+      }
+    ],
+    "terrain_points": 38,
+    "bonus_points": 5,
+    "bonuses": [
+      {
+        "name": "Harmony",
+        "points": 5,
+        "description": "all board positions are filled"
+      }
+    ],
+    "total_points": 43,
+    "terrain_corrections": []
+  },
+  {
+    "image_path": "C:\\Users\\mmads\\Documents\\UNI\\2_Semester\\Design_og_udvikling_af_AIsystemer\\MiniprojektDUAS\\Eksamens Koder\\data\\King Domino dataset\\63.jpg",
+    "terrain_grid": [
+      [
+        "mine",
+        "field",
+        "castle",
+        "field",
+        "water"
+      ],
+      [
+        "forest",
+        "field",
+        "water",
+        "field",
+        "water"
+      ],
+      [
+        "forest",
+        "field",
+        "field",
+        "field",
+        "water"
+      ],
+      [
+        "forest",
+        "forest",
+        "field",
+        "swamp",
+        "water"
+      ],
+      [
+        "forest",
+        "forest",
+        "forest",
+        "forest",
+        "water"
+      ]
+    ],
+    "crown_grid": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "components": [
+      {
+        "terrain": "mine",
+        "cells": [
+          [
+            0,
+            0
+          ]
+        ],
+        "size": 1,
+        "crowns": 3,
+        "points": 3
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "size": 8,
+        "crowns": 2,
+        "points": 16
+      },
+      {
+        "terrain": "castle",
+        "cells": [
+          [
+            0,
+            2
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "size": 5,
+        "crowns": 2,
+        "points": 10
+      },
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "size": 8,
+        "crowns": 1,
+        "points": 8
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            1,
+            2
+          ]
+        ],
+        "size": 1,
+        "crowns": 1,
+        "points": 1
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            3,
+            3
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      }
+    ],
+    "terrain_points": 38,
+    "bonus_points": 5,
+    "bonuses": [
+      {
+        "name": "Harmony",
+        "points": 5,
+        "description": "all board positions are filled"
+      }
+    ],
+    "total_points": 43,
+    "terrain_corrections": []
+  },
+  {
+    "image_path": "C:\\Users\\mmads\\Documents\\UNI\\2_Semester\\Design_og_udvikling_af_AIsystemer\\MiniprojektDUAS\\Eksamens Koder\\data\\King Domino dataset\\65.jpg",
+    "terrain_grid": [
+      [
+        "grass",
+        "grass",
+        "water",
+        "field",
+        "swamp"
+      ],
+      [
+        "forest",
+        "grass",
+        "grass",
+        "field",
+        "field"
+      ],
+      [
+        "forest",
+        "grass",
+        "grass",
+        "field",
+        "home"
+      ],
+      [
+        "water",
+        "grass",
+        "grass",
+        "field",
+        "field"
+      ],
+      [
+        "water",
+        "grass",
+        "grass",
+        "grass",
+        "grass"
+      ]
+    ],
+    "crown_grid": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    ],
+    "components": [
+      {
+        "terrain": "grass",
+        "cells": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "size": 12,
+        "crowns": 6,
+        "points": 72
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            0,
+            2
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "size": 6,
+        "crowns": 1,
+        "points": 6
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            0,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "size": 2,
+        "crowns": 1,
+        "points": 2
+      },
+      {
+        "terrain": "home",
+        "cells": [
+          [
+            2,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "water",
+        "cells": [
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "size": 2,
+        "crowns": 0,
+        "points": 0
+      }
+    ],
+    "terrain_points": 80,
+    "bonus_points": 5,
+    "bonuses": [
+      {
+        "name": "Harmony",
+        "points": 5,
+        "description": "all board positions are filled"
+      }
+    ],
+    "total_points": 85,
+    "terrain_corrections": []
+  },
+  {
+    "image_path": "C:\\Users\\mmads\\Documents\\UNI\\2_Semester\\Design_og_udvikling_af_AIsystemer\\MiniprojektDUAS\\Eksamens Koder\\data\\King Domino dataset\\68.jpg",
+    "terrain_grid": [
+      [
+        "forest",
+        "forest",
+        "forest",
+        "forest",
+        "forest"
+      ],
+      [
+        "forest",
+        "field",
+        "field",
+        "field",
+        "field"
+      ],
+      [
+        "forest",
+        "field",
+        "field",
+        "field",
+        "field"
+      ],
+      [
+        "forest",
+        "field",
+        "forest",
+        "forest",
+        "field"
+      ],
+      [
+        "forest",
+        "forest",
+        "forest",
+        "forest",
+        "swamp"
+      ]
+    ],
+    "crown_grid": [
+      [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "components": [
+      {
+        "terrain": "forest",
+        "cells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "size": 14,
+        "crowns": 4,
+        "points": 56
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "size": 10,
+        "crowns": 1,
+        "points": 10
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            4,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      }
+    ],
+    "terrain_points": 66,
+    "bonus_points": 5,
+    "bonuses": [
+      {
+        "name": "Harmony",
+        "points": 5,
+        "description": "all board positions are filled"
+      }
+    ],
+    "total_points": 71,
+    "terrain_corrections": []
+  },
+  {
+    "image_path": "C:\\Users\\mmads\\Documents\\UNI\\2_Semester\\Design_og_udvikling_af_AIsystemer\\MiniprojektDUAS\\Eksamens Koder\\data\\King Domino dataset\\69.jpg",
+    "terrain_grid": [
+      [
+        "field",
+        "field",
+        "field",
+        "field",
+        "field"
+      ],
+      [
+        "swamp",
+        "mine",
+        "mine",
+        "mine",
+        "mine"
+      ],
+      [
+        "swamp",
+        "mine",
+        "mine",
+        "swamp",
+        "field"
+      ],
+      [
+        "swamp",
+        "field",
+        "swamp",
+        "swamp",
+        "grass"
+      ],
+      [
+        "swamp",
+        "swamp",
+        "swamp",
+        "grass",
+        "swamp"
+      ]
+    ],
+    "crown_grid": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        3,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    ],
+    "components": [
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "size": 5,
+        "crowns": 2,
+        "points": 10
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "size": 9,
+        "crowns": 6,
+        "points": 54
+      },
+      {
+        "terrain": "mine",
+        "cells": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "size": 6,
+        "crowns": 10,
+        "points": 60
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            2,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            3,
+            1
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "grass",
+        "cells": [
+          [
+            3,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "grass",
+        "cells": [
+          [
+            4,
+            3
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            4,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      }
+    ],
+    "terrain_points": 124,
+    "bonus_points": 5,
+    "bonuses": [
+      {
+        "name": "Harmony",
+        "points": 5,
+        "description": "all board positions are filled"
+      }
+    ],
+    "total_points": 129,
+    "terrain_corrections": []
+  },
+  {
+    "image_path": "C:\\Users\\mmads\\Documents\\UNI\\2_Semester\\Design_og_udvikling_af_AIsystemer\\MiniprojektDUAS\\Eksamens Koder\\data\\King Domino dataset\\73.jpg",
+    "terrain_grid": [
+      [
+        "field",
+        "field",
+        "field",
+        "field",
+        "field"
+      ],
+      [
+        "swamp",
+        "mine",
+        "mine",
+        "mine",
+        "mine"
+      ],
+      [
+        "swamp",
+        "mine",
+        "mine",
+        "swamp",
+        "field"
+      ],
+      [
+        "swamp",
+        "field",
+        "swamp",
+        "swamp",
+        "grass"
+      ],
+      [
+        "swamp",
+        "swamp",
+        "swamp",
+        "grass",
+        "castle"
+      ]
+    ],
+    "crown_grid": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        3,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    ],
+    "components": [
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "size": 5,
+        "crowns": 2,
+        "points": 10
+      },
+      {
+        "terrain": "swamp",
+        "cells": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "size": 9,
+        "crowns": 6,
+        "points": 54
+      },
+      {
+        "terrain": "mine",
+        "cells": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "size": 6,
+        "crowns": 10,
+        "points": 60
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            2,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "field",
+        "cells": [
+          [
+            3,
+            1
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "grass",
+        "cells": [
+          [
+            3,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "grass",
+        "cells": [
+          [
+            4,
+            3
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      },
+      {
+        "terrain": "castle",
+        "cells": [
+          [
+            4,
+            4
+          ]
+        ],
+        "size": 1,
+        "crowns": 0,
+        "points": 0
+      }
+    ],
+    "terrain_points": 124,
+    "bonus_points": 5,
+    "bonuses": [
+      {
+        "name": "Harmony",
+        "points": 5,
+        "description": "all board positions are filled"
+      }
+    ],
+    "total_points": 129,
+    "terrain_corrections": []
+  }
+]
